@@ -1,0 +1,12 @@
+h2{
+    color: rebeccapurple;
+    text-decoration: underline;
+}
+p{
+    color: darkslategray;
+   text-decoration: spelling-error;
+}
+button{
+    background-color: khaki;
+    border: 10px solid darkslategray;
+}
